@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["K2DK2LUJY4.de.jukeboxquiz.app"],
+      "components": [
+        { "/": "/musik-bingo-lobby/*", "?": { "l": "????" }, "comment": "Bingo-Lobby beitreten (QR-Code der Lobby)" },
+        { "/": "/jukebox/*", "#": "code=*", "comment": "Persönlichen Code übernehmen" },
+        { "/": "/jukebox/*", "#": "sync", "comment": "Fenster „Dein Code“" }
+      ]
+    }]
+  },
+  "webcredentials": { "apps": ["K2DK2LUJY4.de.jukeboxquiz.app"] }
+}
