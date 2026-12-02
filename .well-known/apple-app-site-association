@@ -9,5 +9,6 @@
       ]
     }]
   },
-  "webcredentials": { "apps": ["K2DK2LUJY4.de.jukeboxquiz.app"] }
+  "webcredentials": { "apps": ["K2DK2LUJY4.de.jukeboxquiz.app"] },
+  "appclips": { "apps": ["K2DK2LUJY4.de.jukeboxquiz.app.Clip"] }
 }
