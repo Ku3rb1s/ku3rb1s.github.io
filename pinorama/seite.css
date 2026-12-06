@@ -1,4 +1,4 @@
-/* Pinorama – Datenschutz und Hilfe. Look wie die App: Systemschrift, iOS-Systemfarben hell/dunkel, gruppierte Karten. */
+/* pinorama – Datenschutz und Hilfe. Look wie die App: Systemschrift, iOS-Systemfarben hell/dunkel, gruppierte Karten. */
 :root {
   color-scheme: light dark;
   --bg: #f2f2f7; --card: #fff; --label: #000; --label-2: rgba(60, 60, 67, .6); --sep: rgba(60, 60, 67, .18); --tint: #007aff;
