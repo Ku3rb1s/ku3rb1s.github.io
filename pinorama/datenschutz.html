@@ -40,7 +40,7 @@
 
     <h2>Party</h2>
     <p>Spielst du eine Party, kommt dein Gerät in einen Raum auf unserem Server (Cloudflare Workers / Durable Objects, Cloudflare, Inc.) – ohne Anmeldung.
-      Gespeichert werden der Spielername, deine Tipps, die Punkte und der Spielstand des Raums. Damit du nach einem Verbindungsabbruch
+      Gespeichert werden der Spielername, dein Avatar (Emoji und Farbe), deine Tipps, die Punkte und der Spielstand des Raums. Damit du nach einem Verbindungsabbruch
       wieder hineinkommst, erzeugt die App einmalig einen zufälligen Geräteschlüssel; der Raum kennt nur eine Prüfsumme davon.
       <b>Ein Raum wird spätestens 12 Stunden nach der letzten Änderung gelöscht.</b></p>
     <p>Gegen Missbrauch zählen wir falsch eingegebene Raumcodes und schnelle Beitritte pro Internetanschluss. Dafür wird aus der IP-Adresse,
@@ -51,6 +51,10 @@
       <li><b>Daily:</b> Die Orte des Tages holt die App von unserem Server. Dabei wird nichts von dir gesendet außer der üblichen Anfrage.</li>
       <li><b>Polarlichter:</b> Ist „Tag und Nacht“ an, lädt die App höchstens alle 30 Minuten die Polarlicht-Vorhersage des US-Wetterdienstes
         NOAA (swpc.noaa.gov).</li>
+      <li><b>Fotos in Erkunden:</b> Tippst du ein Wahrzeichen an, lädt die App sein Foto von Wikimedia Commons (upload.wikimedia.org,
+        Wikimedia Foundation). Erst beim Antippen, und es wird nichts von dir gesendet außer der üblichen Anfrage.</li>
+      <li><b>3D-Ansicht in Erkunden:</b> Öffnest du die 3D- oder Satellitenansicht, lädt Apple Karten (MapKit) die Bilder dieser Stelle.
+        Dafür gilt der Datenschutz von Apple; dein eigener Standort wird nicht verwendet.</li>
     </ul>
     <p>Wie bei jedem Abruf im Internet sehen diese Server deine IP-Adresse. Unser Server speichert sie nicht.</p>
 
@@ -90,7 +94,7 @@
 
     <h2>Party</h2>
     <p>When you play a Party, your device joins a room on our server (Cloudflare Workers / Durable Objects, Cloudflare, Inc.) – no sign-in.
-      We store the player name, your guesses, the points and the room’s game state. So you can rejoin after losing connection, the app creates a
+      We store the player name, your avatar (emoji and colour), your guesses, the points and the room’s game state. So you can rejoin after losing connection, the app creates a
       random device key once; the room only knows a checksum of it. <b>A room is deleted at the latest 12 hours after its last change.</b></p>
     <p>To prevent abuse we count wrong room codes and rapid joins per internet connection, using a checksum of the IP address, a secret key and the date.
       The IP address itself is not stored; the counters are deleted by the next day.</p>
@@ -99,6 +103,10 @@
     <ul>
       <li><b>Daily:</b> the day’s places come from our server. Nothing about you is sent besides the usual request.</li>
       <li><b>Auroras:</b> with “Day and Night” on, the app loads the aurora forecast of the US weather service NOAA (swpc.noaa.gov) at most every 30 minutes.</li>
+      <li><b>Photos in Explore:</b> when you tap a landmark, the app loads its photo from Wikimedia Commons (upload.wikimedia.org, Wikimedia Foundation) –
+        only on tap, and nothing about you is sent besides the usual request.</li>
+      <li><b>3D view in Explore:</b> when you open the 3D or satellite view, Apple Maps (MapKit) loads the imagery of that spot.
+        Apple’s privacy policy applies; your own location is not used.</li>
     </ul>
     <p>As with any internet request, these servers see your IP address. Our server does not store it.</p>
 
