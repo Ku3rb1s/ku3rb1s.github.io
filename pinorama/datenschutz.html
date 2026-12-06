@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datenschutz · Pinorama</title>
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="seite.css">
+</head>
+<body>
+<main>
+  <nav class="top"><a href="support.html">Hilfe &amp; Kontakt</a><a href="#de">Deutsch</a><a href="#en">English</a></nav>
+  <h1>Datenschutz</h1>
+  <p class="muted">Pinorama – Geo-Spiel für iPhone · Stand: 6. Dezember 2026</p>
+
+  <section id="de" lang="de">
+    <h2>Kurz gesagt</h2>
+    <ul>
+      <li>Kein Konto, keine Werbung, kein Tracking, keine Analyse-Dienste, kein Standort.</li>
+      <li>Ergebnisse, Statistik, Einstellungen und dein Profil bleiben auf deinem iPhone – und, wenn es bei iCloud angemeldet ist, in deiner iCloud.</li>
+      <li>An unseren Server gehen nur Daten, wenn du eine Party spielst – und auch dann nur so lange, wie die Party dauert.</li>
+    </ul>
+
+    <h2>Verantwortlich</h2>
+    <p>Nik Rüggeberg<br>E-Mail: <a href="mailto:nikrueggeberg00@gmail.com">nikrueggeberg00@gmail.com</a></p>
+
+    <h2>Auf deinem iPhone</h2>
+    <p>Die App speichert Ergebnisse, Statistik, Volltreffer, Serie, Lernstand, Einstellungen und dein Profil (Name, Emoji, Farbe) auf dem Gerät.
+      Diese Daten verlassen das iPhone nicht, außer über iCloud und Game Center (siehe unten). Einstellungen → „Alles löschen“ entfernt sie.</p>
+    <p><b>Kein Standort:</b> Den Startblick aufs Heimatland nimmt die App aus der Region in den iOS-Einstellungen, nicht per GPS.
+      <b>Erinnerungen</b> an das Daily sind lokale Mitteilungen – sie werden auf dem iPhone geplant, nicht von einem Server geschickt.</p>
+
+    <h2>iCloud</h2>
+    <p>Damit dein Spielstand auf allen deinen Geräten gleich ist, legt die App eine Kopie in deiner iCloud ab (iCloud-Schlüssel-Wert-Speicher, Apple).
+      Wir haben darauf keinen Zugriff. Es gelten die Datenschutzbestimmungen von Apple.</p>
+
+    <h2>Game Center</h2>
+    <p>Bist du bei Game Center angemeldet, schickt die App deine Punkte für Bestenlisten und deine Erfolge an Apple. Wer sie sieht, stellst du in
+      Game Center ein. Ohne Game Center spielst du alles genauso. Es gelten die Datenschutzbestimmungen von Apple.</p>
+
+    <h2>Party</h2>
+    <p>Spielst du eine Party, kommt dein Gerät in einen Raum auf unserem Server (Cloudflare Workers / Durable Objects, Cloudflare, Inc.) – ohne Anmeldung.
+      Gespeichert werden der Spielername, deine Tipps, die Punkte und der Spielstand des Raums. Damit du nach einem Verbindungsabbruch
+      wieder hineinkommst, erzeugt die App einmalig einen zufälligen Geräteschlüssel; der Raum kennt nur eine Prüfsumme davon.
+      <b>Ein Raum wird spätestens 12 Stunden nach der letzten Änderung gelöscht.</b></p>
+    <p>Gegen Missbrauch zählen wir falsch eingegebene Raumcodes und schnelle Beitritte pro Internetanschluss. Dafür wird aus der IP-Adresse,
+      einem geheimen Schlüssel und dem Datum eine Prüfsumme gebildet; die IP-Adresse selbst wird nicht gespeichert, die Zähler werden spätestens am nächsten Tag gelöscht.</p>
+
+    <h2>Was die App lädt</h2>
+    <ul>
+      <li><b>Daily:</b> Die Orte des Tages holt die App von unserem Server. Dabei wird nichts von dir gesendet außer der üblichen Anfrage.</li>
+      <li><b>Polarlichter:</b> Ist „Tag und Nacht“ an, lädt die App höchstens alle 30 Minuten die Polarlicht-Vorhersage des US-Wetterdienstes
+        NOAA (swpc.noaa.gov).</li>
+    </ul>
+    <p>Wie bei jedem Abruf im Internet sehen diese Server deine IP-Adresse. Unser Server speichert sie nicht.</p>
+
+    <h2>Teilen</h2>
+    <p>Ergebnisse und Raumcodes teilst du über das Teilen-Menü von iOS. Was du teilst und mit wem, entscheidest du; die App sendet dabei selbst nichts.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht,
+      dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da wir keine Daten über dich dauerhaft speichern, löschst du am schnellsten selbst:
+      Einstellungen → „Alles löschen“. Bei Fragen schreib an die oben genannte Adresse.</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>In short</h2>
+    <ul>
+      <li>No account, no ads, no tracking, no analytics, no location.</li>
+      <li>Results, statistics, settings and your profile stay on your iPhone – and in your iCloud if you are signed in.</li>
+      <li>Data only reaches our server when you play a Party, and only for as long as the Party lasts.</li>
+    </ul>
+
+    <h2>Controller</h2>
+    <p>Nik Rüggeberg<br>Email: <a href="mailto:nikrueggeberg00@gmail.com">nikrueggeberg00@gmail.com</a></p>
+
+    <h2>On your iPhone</h2>
+    <p>The app stores results, statistics, bullseyes, streak, learning progress, settings and your profile (name, emoji, colour) on the device.
+      This data never leaves your iPhone except through iCloud and Game Center (see below). Settings → “Delete Everything” removes it.</p>
+    <p><b>No location:</b> the starting view of your home country comes from the region in iOS Settings, not GPS.
+      Daily <b>reminders</b> are local notifications scheduled on your iPhone, not sent by a server.</p>
+
+    <h2>iCloud</h2>
+    <p>To keep your progress the same on all your devices, the app stores a copy in your iCloud (iCloud key-value storage, Apple).
+      We have no access to it. Apple’s privacy policy applies.</p>
+
+    <h2>Game Center</h2>
+    <p>If you are signed in to Game Center, the app sends your scores for leaderboards and your achievements to Apple. You decide in Game Center
+      who can see them. Everything works the same without Game Center. Apple’s privacy policy applies.</p>
+
+    <h2>Party</h2>
+    <p>When you play a Party, your device joins a room on our server (Cloudflare Workers / Durable Objects, Cloudflare, Inc.) – no sign-in.
+      We store the player name, your guesses, the points and the room’s game state. So you can rejoin after losing connection, the app creates a
+      random device key once; the room only knows a checksum of it. <b>A room is deleted at the latest 12 hours after its last change.</b></p>
+    <p>To prevent abuse we count wrong room codes and rapid joins per internet connection, using a checksum of the IP address, a secret key and the date.
+      The IP address itself is not stored; the counters are deleted by the next day.</p>
+
+    <h2>What the app downloads</h2>
+    <ul>
+      <li><b>Daily:</b> the day’s places come from our server. Nothing about you is sent besides the usual request.</li>
+      <li><b>Auroras:</b> with “Day and Night” on, the app loads the aurora forecast of the US weather service NOAA (swpc.noaa.gov) at most every 30 minutes.</li>
+    </ul>
+    <p>As with any internet request, these servers see your IP address. Our server does not store it.</p>
+
+    <h2>Sharing</h2>
+    <p>You share results and room codes through the iOS share sheet. You decide what to share and with whom; the app itself sends nothing.</p>
+
+    <h2>Your rights</h2>
+    <p>You have the right of access, rectification, erasure, restriction, data portability and objection, and the right to lodge a complaint with a
+      supervisory authority. Since we keep no lasting data about you, the quickest way is to delete it yourself: Settings → “Delete Everything”.
+      For questions, contact the address above.</p>
+  </section>
+</main>
+</body>
+</html>
